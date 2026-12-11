@@ -20,3 +20,4 @@
 - https://vita.sok.lv/ (Vita)
 - https://be850.sok.lv/ (Book850)
 - https://eli5.sok.lv/ (ELI5)
+- https://lv.sok.lv/ (LV Story)

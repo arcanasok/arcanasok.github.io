@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-10.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-11.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2026-12-10)
-- [The Architecture of Endurance Under a Fresh New Moon](https://arcana.sok.lv/episodes/2026-12-10/)
-- Spread Code: 53-63-68 (Was: #53 Four of Swords (Upright), Is: #63 King of Swords (Upright), Will Be: #68 Five of Pentacles (Upright))
+## Latest Episode (2026-12-11)
+- [The Architecture of Endurance: Pausing Before the Spark Sparks](https://arcana.sok.lv/episodes/2026-12-11/)
+- Spread Code: 53-22-31 (Was: #53 Four of Swords (Upright), Is: #22 Ace of Wands (Reversed), Will Be: #31 Ten of Wands (Reversed))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (1 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (2 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains

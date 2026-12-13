@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-12.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-13.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2026-12-12)
-- [The Chariot's Harness: From Sleepless Worry to Decisive Momentum](https://arcana.sok.lv/episodes/2026-12-12/)
-- Spread Code: 58-23-07 (Was: #58 Nine of Swords (Reversed), Is: #23 Two of Wands (Upright), Will Be: #07 The Chariot (Upright))
+## Latest Episode (2026-12-13)
+- [The Architecture of Insight: From Fractured Drift to Focused Fire](https://arcana.sok.lv/episodes/2026-12-13/)
+- Spread Code: 37-45-23 (Was: #37 Two of Cups (Reversed) | Is: #45 Ten of Cups (Upright) | Will Be: #23 Two of Wands (Upright))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (3 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (4 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains

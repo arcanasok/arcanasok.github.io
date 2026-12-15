@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-14.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-15.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2026-12-14)
-- [From Stalled Sparks to Rapid Flight: The Discipline of Momentum](https://arcana.sok.lv/episodes/2026-12-14/)
-- Spread Code: 22-29-44 (Was: #22 Ace of Wands (Reversed), Is: #29 Eight of Wands (Upright), Will Be: #44 Nine of Cups (Upright))
+## Latest Episode (2026-12-15)
+- [From Generative Ground to the Disciplined Helm of Clarity](https://arcana.sok.lv/episodes/2026-12-15/)
+- Spread Code: 03-07-63 (Was: #03 The Empress (Upright), Is: #07 The Chariot (Upright), Will Be: #63 King of Swords (Upright))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (5 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (6 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains

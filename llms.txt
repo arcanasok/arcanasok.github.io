@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-15.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-16.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2026-12-15)
-- [From Generative Ground to the Disciplined Helm of Clarity](https://arcana.sok.lv/episodes/2026-12-15/)
-- Spread Code: 03-07-63 (Was: #03 The Empress (Upright), Is: #07 The Chariot (Upright), Will Be: #63 King of Swords (Upright))
+## Latest Episode (2026-12-16)
+- [From Personal Satisfaction to Shared Joy and Conscious Choice](https://arcana.sok.lv/episodes/2026-12-16/)
+- Spread Code: 44-38-06 (Was: #44 Nine of Cups (Upright), Is: #38 Three of Cups (Upright), Will Be: #06 The Lovers (Upright))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (6 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (7 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains

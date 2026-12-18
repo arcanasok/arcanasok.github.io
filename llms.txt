@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-17.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-18.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2026-12-17)
-- [The Architecture of Intuition](https://arcana.sok.lv/episodes/2026-12-17/)
-- Spread Code: 02-40-65 (Was: #02 The High Priestess (Upright), Is: #40 Five of Cups (Reversed), Will Be: #65 Two of Pentacles (Upright))
+## Latest Episode (2026-12-18)
+- [The Air Before the Inversion: Logic Meets the Pause](https://arcana.sok.lv/episodes/2026-12-18/)
+- Spread Code: 51-60-12 (Was: #51 Two of Swords (Upright), Is: #60 Page of Swords (Upright), Will Be: #12 The Hanged Man (Upright))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (8 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (9 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains

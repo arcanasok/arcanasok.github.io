@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-19.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-20.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2026-12-19)
-- [Breaking the Loop: From Emotional Drift to Conscious Release](https://arcana.sok.lv/episodes/2026-12-19/)
-- Spread Code: 49-68-15 (Was: #49 King of Cups (Reversed), Is: #68 Five of Pentacles (Reversed), Will Be: #15 The Devil (Reversed))
+## Latest Episode (2026-12-20)
+- [The Calculus of Clarity: From Romantic Drift to Friction](https://arcana.sok.lv/episodes/2026-12-20/)
+- Spread Code: 47-62-26 (Was: #47 Knight of Cups (Upright), Is: #62 Queen of Swords (Reversed), Will Be: #26 Five of Wands (Upright))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (10 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (11 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains

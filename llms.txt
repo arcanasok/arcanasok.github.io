@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-21.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-22.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2026-12-21)
-- [The Calculus of Grounding: From Zero-Point Leap to Tangible Balance](https://arcana.sok.lv/episodes/2026-12-21/)
-- Spread Code: 00-70-65 (Was: #00 The Fool (Upright), Is: #70 Seven of Pentacles (Upright), Will Be: #65 Two of Pentacles (Upright))
+## Latest Episode (2026-12-22)
+- [The Velocity of Vocation: From Awakening to Alignment](https://arcana.sok.lv/episodes/2026-12-22/)
+- Spread Code: 20-45-06 (Was: #20 Judgement (Upright), Is: #45 Ten of Cups (Upright), Will Be: #06 The Lovers (Upright))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (12 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (13 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains

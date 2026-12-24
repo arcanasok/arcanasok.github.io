@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-23.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-24.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2026-12-23)
-- [The Architecture of Release: From Trustful Paces to Pruned Horizons](https://arcana.sok.lv/episodes/2026-12-23/)
-- Spread Code: 47-56-59 (Was: #47 Knight of Cups (Upright), Is: #56 Seven of Swords (Upright), Will Be: #59 Ten of Swords (Reversed))
+## Latest Episode (2026-12-24)
+- [The Workshop Floor: From Cleared Air to Tangible Foundations](https://arcana.sok.lv/episodes/2026-12-24/)
+- Spread Code: 52-66-70 (Was: #52 Three of Swords (Reversed), Is: #66 Three of Pentacles (Upright), Will Be: #70 Seven of Pentacles (Upright))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (14 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (15 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains

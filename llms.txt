@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-29.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2026-12-30.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2026-12-29)
-- [Stepping Out of the Mist: From Blind Illusion to Honest Focus](https://arcana.sok.lv/episodes/2026-12-29/)
-- Spread Code: 18-00-56 (Was: #18 The Moon (Upright), Is: #00 The Fool (Upright), Will Be: #56 Seven of Swords (Reversed))
+## Latest Episode (2026-12-30)
+- [From Sharp Clarity to Radiant Truth: The Path of Accelerated Focus](https://arcana.sok.lv/episodes/2026-12-30/)
+- Spread Code: 62-19-29 (Was: #62 Queen of Swords (Upright), Is: #19 The Sun (Upright), Will Be: #29 Eight of Wands (Upright))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (20 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (21 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains

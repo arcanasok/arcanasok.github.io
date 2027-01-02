@@ -1,15 +1,15 @@
 # arcana.sok.lv — Daily 3-Card Tarot Serial & Interactive 78-Card Deck
 
-> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2027-01-01.
+> Daily 3-card Tarot serial ('Was -> Is -> Will Be') synced with astronomical ephemeris Moon phase. Updated 2027-01-02.
 > Reflection & entertainment only — never financial, investment, medical, or legal advice.
 
-## Latest Episode (2027-01-01)
-- [From Collaboration to Quiet Wisdom: The Architecture of Balance](https://arcana.sok.lv/episodes/2027-01-01/)
-- Spread Code: 66-09-44 (Was: #66 Three of Pentacles (Upright), Is: #09 The Hermit (Upright), Will Be: #44 Nine of Cups (Upright))
+## Latest Episode (2027-01-02)
+- [From Shielded Fortitude to the Master Toolkit: Guarding Your Edge](https://arcana.sok.lv/episodes/2027-01-02/)
+- Spread Code: 62-30-01 (Was: #62 Queen of Swords (Reversed), Is: #30 Nine of Wands (Upright), Will Be: #01 The Magician (Upright))
 
 ## Primary Navigation
 - [Home & Interactive 78-Card Draw](https://arcana.sok.lv/)
-- [Archive (23 episodes)](https://arcana.sok.lv/archive/)
+- [Archive (24 episodes)](https://arcana.sok.lv/archive/)
 - [RSS](https://arcana.sok.lv/rss.xml) | [Sitemap](https://arcana.sok.lv/sitemap.xml)
 
 ## Sibling Domains
